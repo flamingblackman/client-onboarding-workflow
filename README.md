@@ -1,5 +1,7 @@
 > Personal automation demo. Fictional data only, not deployed for a client or employer. My contribution: defined requirements, directed AI-assisted implementation, tested status transitions and failure cases, documented maintenance.
 
+I built this because intake chaos is where good clients get lost. Form in, status tracked, follow-up flagged. No sticky notes, no guessing.
+
 # 🚀 Client Onboarding Workflow - Intake Pipeline
 
 ![Personal demo](https://img.shields.io/badge/Personal%20demo-fictional%20data-blue)
